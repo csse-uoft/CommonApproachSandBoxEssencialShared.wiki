@@ -19,3 +19,7 @@ You can manage your groups.
 
 ### Report Download
 You can download various types of reports in txt files.
+
+***
+
+[[Move back to Table of Contents|Home]]

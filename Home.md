@@ -1,1 +1,21 @@
 Welcome to the wiki page of PathFinder!
+
+## Table of Contents
+* [[Introduction|Introduction]]
+
+# Introduction
+PathFinder is a web-based application.
+
+# Functionality
+### Group Management
+You can manage your groups.
+### Organization Management
+### Stakeholder Management
+### Code Management
+### User Management
+### Indicator Management
+### Theme Management
+### File Upload
+### Report Download
+You can download various types of reports in txt files.
+# Requirement

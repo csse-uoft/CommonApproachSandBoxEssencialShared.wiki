@@ -1,1 +1,1 @@
-Welcome to the CommonApproachSandboxTesting wiki!
+Welcome to the wiki page of PathFinder!

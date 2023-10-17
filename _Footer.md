@@ -1,1 +1,1 @@
-© 2023 University of Toronto
+© 2023 University of Toronto, MIE

@@ -3,7 +3,7 @@
 **_(Note: This page is under construction)_**
 
 # Table of Contents
-* [[Introduction|introduction]]
+* [[Introduction|Introduction]]
 * [[Functionality|functionality]]
 * [[Requirements|requirements]]
 

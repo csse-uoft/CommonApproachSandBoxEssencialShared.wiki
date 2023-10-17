@@ -3,13 +3,12 @@
 **_(Note: This page is under construction)_**
 
 # Table of Contents
-* [Introduction](#introduction)
-* [Functionality](#functionality)
-* [Requirements](#requirements)
+* [[Introduction|introduction]]
+* [[Functionality|functionality]]
+* [[Requirements|requirements]]
 
 
-# Introduction
-PathFinder is a web-based application.
+
 
 
 # Functionality

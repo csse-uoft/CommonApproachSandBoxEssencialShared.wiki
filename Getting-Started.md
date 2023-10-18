@@ -1,5 +1,3 @@
-# Getting Started
-
 We use [`yarn`](https://yarnpkg.com/) for managing Node packages.
 Check that you have it with
 ```sh

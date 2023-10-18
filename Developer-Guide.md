@@ -2,6 +2,8 @@
 What is Pathfinder? Explain what this web-based application does. \
 Explain benefits of this project. What can developers earn out of this project? (Why do they need to use this?)
 
+**(Use the sidebar on the right to move to what you're looking for)**
+
 # Tech Stack
 ### Frontend
 > JavaScript, React

@@ -6,6 +6,7 @@
 * [[Introduction|Introduction]]
 * [[Functionality|Functionality]]
 * [[Requirements|Requirements]]
+* [[Developer Guide|Developer Guide]]
 
 
 

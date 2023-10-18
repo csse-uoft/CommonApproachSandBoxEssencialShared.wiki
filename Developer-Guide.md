@@ -5,10 +5,10 @@ Explain benefits of this project. What can developers earn out of this project? 
 **(Use the sidebar on the right to move to the section that you're looking for)**
 
 # Tech Stack
-### Frontend
+#### Frontend
 > JavaScript, React
 
-### Backend
+#### Backend
 > Sparkle, GraphDB, MongoDB
 
 # Getting Started

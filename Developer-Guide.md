@@ -16,7 +16,9 @@ This page illustrates how to set up both the frontend and the backend. \
 Click on [[Getting Started|Getting Started]] for more information.
 
 
-# App Functions
+# Structure
+This page illustrates overall structure of the project and how the frontend and the backend are connected. \
+Click on [[Structure|Structure]] for more information.
 
 # API Reference
 ***

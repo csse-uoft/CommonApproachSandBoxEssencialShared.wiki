@@ -17,7 +17,7 @@ Click on [[Getting Started|Getting Started]] for more information.
 
 
 # Structure
-This page illustrates overall structure of the project and how the frontend and the backend are connected. \
+This page illustrates overall structure of the project (data flow) and how the frontend and the backend are connected. \
 Click on [[Structure|Structure]] for more information.
 
 # API Reference

@@ -56,7 +56,7 @@ npm install -g yarn
 yarn install
 ```
 
-* You should have received `.env` file. Copy `.env` to `./backend/.env`
+* Copy `.env` to `./backend/.env`
 
 > `.env` includes credentials for mailing server.
 

@@ -58,8 +58,7 @@ For example, if the deleted data entries still show up somewhere,
 or if the dropdown menus don't list all entries.
 
 This is a bug. To work around it, clear both GraphDB and MongoDB.
-- **GraphDB:** Go to http://localhost:7200 in your browser and find this button:
-  ![clearing GraphDB](../../../assets/clear-graphdb.png)
+- **GraphDB:** Go to http://localhost:7200 in your browser and clear repository.
 - **MongoDB:** One way is to re-create the entire docker container:
 ```sh
 docker remove mongo

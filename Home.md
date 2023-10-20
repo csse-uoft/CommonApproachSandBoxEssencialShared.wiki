@@ -1,4 +1,4 @@
-**Welcome to the wiki page of PathFinder!** \
+**Welcome to the wiki page of the Common Approach Sandbox!** \
 \
 **_(Note: This page is under construction)_**
 

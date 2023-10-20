@@ -21,6 +21,9 @@ This page illustrates overall structure of the project (data flow) and how the f
 Click on [[Structure|Structure]] for more information.
 
 # API Reference
+This page illustrates API Reference. \
+Click on [[API Reference|API Reference]] for more information.
+
 ***
 [[Move back to Table of Contents|Home]]
 

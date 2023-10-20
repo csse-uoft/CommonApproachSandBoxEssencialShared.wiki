@@ -28,6 +28,11 @@ Click on [[API Reference|API Reference]] for more information.
 This page illustrates data models created by `createGraphDBModel`. \
 Click on [[Data Model|Data Model]] for more information.
 
+# Troubleshooting
+This page illustrates common issues that may arise when working with the project. \
+Click on [[Troubleshooting|Troubleshooting]] for more information.
+
+
 ***
 [[Move back to Table of Contents|Home]]
 

@@ -1,4 +1,4 @@
-All files related to frontend API is in `frontend/src/api`.
+All files related to frontend API are in `frontend/src/api`.
 
 ## advancedSearchAPI
 

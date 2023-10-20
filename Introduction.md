@@ -1,5 +1,5 @@
 # Introduction
-Pathfinder is a web-based application.
+The Common Approach Sandbox is a web-based application that allows Social Purpose Organizations to store and manage impact data, such as stakeholder needs
 
 
 ***

@@ -24,6 +24,10 @@ Click on [[Structure|Structure]] for more information.
 This page illustrates API Reference. \
 Click on [[API Reference|API Reference]] for more information.
 
+# Data Model
+This page illustrates data models created by `createGraphDBModel`. \
+Click on [[Data Model|Data Model]] for more information.
+
 ***
 [[Move back to Table of Contents|Home]]
 
